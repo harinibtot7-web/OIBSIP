@@ -1,23 +1,26 @@
-# OIBSIP | Data Science Internship
+# OIBSIP | Data Science 📊
 
-Turning data into insights, one project at a time! 📊
+**From raw data to meaningful insights.**
 
-Welcome to my repository for the **Oasis Infobyte Data Science Internship**.
-
-This space documents my learning journey through **4 hands-on projects**, exploring data analysis, visualization and machine learning using Python.
+Welcome to my Data Science internship portfolio with **Oasis Infobyte**. This repository showcases hands-on projects focused on data analysis, visualization and machine learning using Python.
 
 ### 🛠️ Tech Stack
 Python • Pandas • NumPy • Matplotlib • Seaborn • Scikit-learn
 
-### 🎯 What I'm Exploring
-- Data Cleaning & Analysis
-- Exploratory Data Analysis
-- Data Visualization
-- Machine Learning
+### 📁 Projects
+1. Iris Flower Classification
+2. Unemployment Analysis
+3. Car Price Prediction
+4. Email Spam Detection
+5. Sales Prediction
 
-### 🚀 The Journey
-Four projects. New challenges. Practical learning. Continuous growth.
+### 💡 Key Learnings
+- Data preprocessing and feature engineering
+- Exploratory data analysis and statistical insights
+- Data visualization and pattern identification
+- Machine learning model development and evaluation
+- Working with real-world datasets and interpreting results
 
 ---
 
-*Learning by doing, growing with every dataset.*
+*Learning through data, one project at a time.*

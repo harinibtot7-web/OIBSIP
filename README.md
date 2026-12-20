@@ -2,8 +2,7 @@
 
 **From raw data to meaningful insights.**
 
-Welcome to my Data Science internship portfolio with **Oasis Infobyte**. This repository showcases hands-on projects focused on data analysis, visualization and machine learning using Python.
-
+Welcome to my Data Science internship portfolio with **Oasis Infobyte** - a collection of hands-on projects exploring the world of data through Python.
 ### 🛠️ Tech Stack
 Python • Pandas • NumPy • Matplotlib • Seaborn • Scikit-learn
 
@@ -24,3 +23,4 @@ Python • Pandas • NumPy • Matplotlib • Seaborn • Scikit-learn
 ---
 
 *Learning through data, one project at a time.*
+*Curiosity drives the questions. Data helps find the answers.*
